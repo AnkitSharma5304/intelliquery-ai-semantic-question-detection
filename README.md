@@ -1,83 +1,173 @@
-# 🤖 Duplicate Question Detection using Quora Dataset - NLP application
+# 🤖 IntelliQuery AI — Semantic Duplicate Question Detection using Advanced NLP & Machine Learning
 
-This project focuses on building a machine learning model to identify **duplicate questions** on Quora — questions that are phrased differently but mean the same thing. It uses Quora’s publicly released dataset containing over 400,000 question pairs.
+IntelliQuery AI is an advanced Natural Language Processing (NLP) and Machine Learning project designed to identify semantically similar or duplicate questions. The system analyzes pairs of questions and predicts whether they convey the same intent, even if written differently.
+
+This project leverages the publicly available **Quora Question Pairs Dataset** containing more than **400,000 real-world question pairs** to build an intelligent semantic similarity detection pipeline.
 
 ---
 
 ## 📌 Problem Statement
 
-Given two questions, determine whether they are semantically equivalent (i.e., duplicates). This task is critical for platforms like Quora to reduce redundancy and ensure that users access consistent, high-quality answers.
+Online discussion platforms frequently encounter duplicate or semantically identical questions written in different forms. Detecting such duplicate queries is essential for:
 
-Example:
-- “What is the most populous state in the USA?”
-- “Which state in the United States has the most people?”
+* Improving search efficiency
+* Reducing redundant content
+* Enhancing user experience
+* Organizing knowledge repositories
 
-These questions are different in structure but share the same intent.
+### Example:
+
+* “What is the most populous state in the USA?”
+* “Which state in the United States has the highest population?”
+
+Although structurally different, both questions express the same semantic meaning.
+
+The objective of this project is to build an AI-powered system capable of automatically detecting such semantic similarities using NLP and Machine Learning techniques.
 
 ---
 
 ## 📁 Dataset Overview
 
-- **Source**: [Quora First Dataset Release](https://www.kaggle.com/datasets/quora/question-pairs-dataset)
-- **Columns**:
-  - `id`: Unique ID for the question pair
-  - `qid1`, `qid2`: Unique IDs for each question
-  - `question1`, `question2`: Text of each question
-  - `is_duplicate`: Target variable (1 if duplicate, else 0)
+* **Dataset Source:** Quora Question Pairs Dataset
+* **Dataset Size:** 400,000+ question pairs
+* **Task Type:** Binary Classification
+
+### Dataset Features
+
+* `id` → Unique identifier for each question pair
+* `qid1`, `qid2` → Unique question identifiers
+* `question1`, `question2` → Input question pairs
+* `is_duplicate` → Target label (1 = duplicate, 0 = non-duplicate)
 
 ---
 
-## 🛠️ Project Workflow
+## ⚙️ System Architecture & Workflow
 
-1. **Data Cleaning**
-   - Null value handling
-   - Text preprocessing (lowercasing, punctuation removal, stopword removal)
+### 1️⃣ Data Preprocessing & Cleaning
 
-2. **Exploratory Data Analysis (EDA)**
-   - Distribution of duplicates vs. non-duplicates
-   - Question frequency and length analysis
-
-3. **Feature Engineering**
-   - Text-based similarity features (TF-IDF, word overlap, fuzzy matching)
-   - Embedding-based features (e.g., Word2Vec, GloVe)
-
-4. **Modeling**
-   - Machine learning models: Logistic Regression, Random Forest, XGBoost
-
-5. **Evaluation**
-   - Metrics: Accuracy, F1 Score, Precision, Recall
-   - Confusion matrix and ROC curve
+* Handling missing and null values
+* Lowercasing and normalization
+* Punctuation removal
+* Stopword removal
+* Tokenization and stemming
 
 ---
 
-## 🧠 Technologies Used
+### 2️⃣ Exploratory Data Analysis (EDA)
 
-- Python
-- Pandas, NumPy
-- NLTK / SpaCy
-- Scikit-learn
-- XGBoost
-
----
-
-## 📊 Results
-
-- Achieved accuracy of **79.2%** (among the top accuracies on this dataset)
+* Duplicate vs non-duplicate distribution analysis
+* Question length distribution
+* Common word frequency analysis
+* Semantic pattern visualization
 
 ---
 
+### 3️⃣ Feature Engineering
+
+The project utilizes multiple NLP-based similarity features including:
+
+* TF-IDF vectorization
+* Word overlap ratio
+* Cosine similarity
+* Fuzzy string matching
+* Length-based statistical features
+* Embedding-based semantic representations
+
+---
+
+### 4️⃣ Machine Learning Models
+
+Multiple supervised learning models were implemented and compared:
+
+* Logistic Regression
+* Random Forest Classifier
+* XGBoost Classifier
+
+---
+
+### 5️⃣ Model Evaluation
+
+Evaluation metrics used:
+
+* Accuracy
+* Precision
+* Recall
+* F1 Score
+* ROC-AUC Curve
+* Confusion Matrix
+
+---
+
+## 🧠 Technologies & Libraries Used
+
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* NLTK
+* SpaCy
+* XGBoost
+* Matplotlib
+* Seaborn
+
+---
+
+## 📊 Results & Performance
+
+✅ Achieved semantic duplicate detection accuracy of **79.2%**
+
+✅ Successfully identified semantically equivalent questions despite structural differences
+
+✅ Improved contextual similarity detection using NLP feature engineering techniques
+
+---
+
+## 🚀 Key Highlights
+
+* End-to-end NLP pipeline implementation
+* Semantic similarity analysis
+* Advanced feature engineering
+* Real-world dataset handling
+* Machine Learning model comparison
+* Text preprocessing and vectorization
+* Classification model optimization
+
+---
+
+## 🔮 Future Improvements
+
+* Deep Learning based Siamese Networks
+* Transformer-based architectures (BERT)
+* Real-time API deployment
+* Streamlit web interface
+* Multilingual semantic similarity detection
+
+---
 
 ## 🙏 Acknowledgements
 
-- [Quora’s Dataset Announcement](https://www.kaggle.com/datasets/quora/question-pairs-dataset)
-- Thanks to Quora for enabling open research in semantic similarity tasks.
+* Quora for providing the open-source dataset
+* Kaggle community for dataset hosting and research discussions
 
 ---
 
-## 📬 Contact
+## 👨‍💻 Author
 
-For queries or collaboration:
-**Sujal Goyal**  
-IIIT Bhagalpur 
-Email: sujalgoyal70@gmail.com  
+### Ankit Sharma
 
+B.Tech MnC (BTech. Mathematics and Computing)
+
+Passionate about:
+
+* Artificial Intelligence
+* Machine Learning
+* NLP
+* Competitive Programming
+* Full Stack Development
+
+### Coding Profiles
+
+* GitHub: https://github.com/AnkitSharma5304
+
+---
+# intelliquery-ai-semantic-question-detection
